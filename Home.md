@@ -8,4 +8,4 @@ This page serves the following purposes:
 * Tips and tricks.
 * Plans for future development of the package.
 
-The package is still fresh and new on github. Expect more to come to this soon.
+The package is still fresh and new on github. Expect more to be added soon.
