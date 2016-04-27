@@ -2,6 +2,7 @@
 
 This page serves the following purposes:
 
+* Getting started with the package.
 * Examples that (*hopefully*) inspire you to use the package.
 * Tips and tricks.
 * Plans for future development of the package.
